@@ -1,16 +1,20 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="no-js">
 <head>
   <meta charset="UTF-8">
-  <title>Portfólio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio · Caio Vinicius</title>
+  <script>document.documentElement.classList.remove('no-js');</script>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div class="grid-floor" aria-hidden="true"></div>
+
   <header>
-    <h1>Meu Portfólio</h1>
-    <nav>
+    <a class="logo" href="index.html">CAIO<span>://</span>VINICIUS</a>
+    <nav aria-label="Principal">
       <ul>
-        <li><a href="index.html">Sobre Mim</a></li>
+        <li><a href="index.html">Sobre mim</a></li>
         <li><a href="formacao.html">Formação</a></li>
         <li><a href="portfolio.html">Portfólio</a></li>
         <li><a href="contato.html">Contato</a></li>
@@ -19,16 +23,81 @@
   </header>
 
   <main>
-    <h2>Trabalhos</h2>
-    <ul>
-      <li><a href="https://github.com/CaioViniciusReis/SimuladordePedidos" target="_blank">Simulador de Pedidos</a></li>
-      <li><a href="https://github.com/CaioViniciusReis/Calculadora-python" target="_blank">Calculadora em Python</a></li>
-      <li><a href="https://github.com/CaioViniciusReis/Medieval_strike" target="_blank">Medieval Strike</a></li>
+    <p class="eyebrow fade-in">// projetos</p>
+    <h2 class="fade-in" style="--delay: .1s">Meus <span class="accent">trabalhos</span></h2>
+
+    <section class="panel job fade-in" style="--delay: .15s" aria-labelledby="exp">
+      <p class="eyebrow">// experiência atual</p>
+      <h3 id="exp">Analista de TI Pleno</h3>
+      <p class="org">Almai – Instituto de Neurodesenvolvimento Infantil</p>
+      <p class="when">DESDE JUNHO DE 2025</p>
+      <p class="muted">Responsável pelo suporte e sustentação do ERP TOTVS RM e pelo desenvolvimento interno, com foco em engenharia de dados.</p>
+    </section>
+
+    <h3 class="section-title fade-in">Profissionais</h3>
+    <ul class="cards">
+      <li class="panel card fade-in">
+        <div class="tags"><span class="tag tag--pro">Almai</span><span class="tag">TOTVS RM</span></div>
+        <h3>Implantação dos módulos Financeiro e Suprimentos</h3>
+        <p>Participei da implantação dos módulos Financeiro e de Suprimentos do ERP. Conduzi o projeto de implantação, desenhei os fluxos de pagamento e a cadeia de suprimentos dentro do sistema e desenvolvi relatórios customizados para as áreas.</p>
+        <p class="metric">+30 relatórios customizados</p>
+        <p class="stack">TOTVS RM · Relatórios customizados</p>
+      </li>
+      <li class="panel card fade-in" style="--delay: .1s">
+        <div class="tags"><span class="tag tag--pro">Almai</span><span class="tag">TOTVS RM</span></div>
+        <h3>Folha de Pagamento e Automação de Ponto</h3>
+        <p>Implantei os módulos de Folha de Pagamento e Automação de Ponto do TOTVS RM, levando a gestão de pessoal da empresa para dentro do ERP.</p>
+        <p class="stack">TOTVS RM · RH</p>
+      </li>
+      <li class="panel card fade-in" style="--delay: .2s">
+        <div class="tags"><span class="tag tag--pro">Almai</span><span class="tag">TOTVS RM</span></div>
+        <h3>Sustentação e integrações do ERP</h3>
+        <p>Cuido do funcionamento do ERP no dia a dia: suporte aos usuários, gestão de acessos, análise do funcionamento do sistema, atualizações de versão e integrações com outras soluções da empresa.</p>
+        <p class="metric">~180 usuários atendidos</p>
+        <p class="stack">TOTVS RM · Integrações · Gestão de acessos</p>
+      </li>
+      <li class="panel card fade-in">
+        <div class="tags"><span class="tag tag--pro">Almai</span><span class="tag">Engenharia de dados</span></div>
+        <h3>Data lake</h3>
+        <p>Desenvolvo o data lake de uma das soluções da empresa, cobrindo todo o caminho do dado: extração da fonte, tratamento e disponibilização para análise. Hoje ele recebe os dados de um sistema, e a expansão para novas fontes está em andamento.</p>
+        <p class="stack">Python · SQL · AWS Glue · Apache Iceberg · Lambda · EventBridge · Airflow</p>
+      </li>
+      <li class="panel card fade-in" style="--delay: .1s">
+        <div class="tags"><span class="tag tag--pro">Almai</span><span class="tag">BI</span></div>
+        <h3>Dashboards estratégicos automatizados</h3>
+        <p>Construo dashboards estratégicos para a gestão, alimentados automaticamente a partir dos dados tratados no data lake, sem atualização manual.</p>
+        <p class="metric">Economia de 2 a 3 dias de análise manual</p>
+        <p class="stack">Power BI · Apache Superset · SQL · Python</p>
+      </li>
+    </ul>
+
+    <h3 class="section-title fade-in">Pessoais e acadêmicos</h3>
+    <ul class="cards">
+      <li class="panel card fade-in">
+        <span class="tag">Python</span>
+        <h3>Simulador de Pedidos</h3>
+        <p>Simulador de pedidos em Python.</p>
+        <a href="https://github.com/CaioViniciusReis/SimuladordePedidos" target="_blank" rel="noopener">Ver no GitHub</a>
+      </li>
+      <li class="panel card fade-in" style="--delay: .1s">
+        <span class="tag">Python</span>
+        <h3>Calculadora em Python</h3>
+        <p>Calculadora feita em Python.</p>
+        <a href="https://github.com/CaioViniciusReis/Calculadora-python" target="_blank" rel="noopener">Ver no GitHub</a>
+      </li>
+      <li class="panel card fade-in" style="--delay: .2s">
+        <span class="tag">Python · Jogo</span>
+        <h3>Medieval Strike</h3>
+        <p>Início de desenvolvimento de jogo para a faculdade.</p>
+        <a href="https://github.com/CaioViniciusReis/Medieval_strike" target="_blank" rel="noopener">Ver no GitHub</a>
+      </li>
     </ul>
   </main>
 
   <footer>
-    <p>&copy; 2025 Caio Vinicius</p>
+    <p>&copy; 2025 Caio Vinicius · <a href="https://github.com/CaioViniciusReis" target="_blank" rel="noopener">GitHub</a></p>
   </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>

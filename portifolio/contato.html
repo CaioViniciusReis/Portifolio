@@ -1,16 +1,20 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="no-js">
 <head>
   <meta charset="UTF-8">
-  <title>Contato</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato · Caio Vinicius</title>
+  <script>document.documentElement.classList.remove('no-js');</script>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div class="grid-floor" aria-hidden="true"></div>
+
   <header>
-    <h1>Meu Portfólio</h1>
-    <nav>
+    <a class="logo" href="index.html">CAIO<span>://</span>VINICIUS</a>
+    <nav aria-label="Principal">
       <ul>
-        <li><a href="index.html">Sobre Mim</a></li>
+        <li><a href="index.html">Sobre mim</a></li>
         <li><a href="formacao.html">Formação</a></li>
         <li><a href="portfolio.html">Portfólio</a></li>
         <li><a href="contato.html">Contato</a></li>
@@ -19,23 +23,30 @@
   </header>
 
   <main>
-    <h2>Contato</h2>
-    <form>
-      <label for="nome">Nome:</label><br>
-      <input type="text" id="nome" name="nome"><br>
+    <p class="eyebrow fade-in">// contato</p>
+    <h2 class="fade-in" style="--delay: .1s">Vamos <span class="accent">conversar</span></h2>
 
-      <label for="email">Email:</label><br>
-      <input type="email" id="email" name="email"><br>
-
-      <label for="mensagem">Mensagem:</label><br>
-      <textarea id="mensagem" name="mensagem"></textarea><br>
-
-      <input type="submit" value="Enviar">
+    <form class="panel fade-in" style="--delay: .2s">
+      <div class="field">
+        <label for="nome">Nome</label>
+        <input type="text" id="nome" name="nome" autocomplete="name" required>
+      </div>
+      <div class="field">
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email" autocomplete="email" required>
+      </div>
+      <div class="field">
+        <label for="mensagem">Mensagem</label>
+        <textarea id="mensagem" name="mensagem" required></textarea>
+      </div>
+      <button class="btn btn--magenta" type="submit">Enviar mensagem</button>
     </form>
   </main>
 
   <footer>
-    <p>&copy; 2025 Caio Vinicius</p>
+    <p>&copy; 2025 Caio Vinicius · <a href="https://github.com/CaioViniciusReis" target="_blank" rel="noopener">GitHub</a></p>
   </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>

@@ -1,16 +1,20 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="no-js">
 <head>
   <meta charset="UTF-8">
-  <title>Formação - Portfólio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formação · Caio Vinicius</title>
+  <script>document.documentElement.classList.remove('no-js');</script>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div class="grid-floor" aria-hidden="true"></div>
+
   <header>
-    <h1>Meu Portfólio</h1>
-    <nav>
+    <a class="logo" href="index.html">CAIO<span>://</span>VINICIUS</a>
+    <nav aria-label="Principal">
       <ul>
-        <li><a href="index.html">Sobre Mim</a></li>
+        <li><a href="index.html">Sobre mim</a></li>
         <li><a href="formacao.html">Formação</a></li>
         <li><a href="portfolio.html">Portfólio</a></li>
         <li><a href="contato.html">Contato</a></li>
@@ -19,13 +23,38 @@
   </header>
 
   <main>
-    <h2>Formação</h2>
-    <p>Analise e desevolvimento de sistemas - Uninter (Conclusao em 2025)</p>
-    <p>Idiomas: Português (nativo), Inglês (intermediário)</p>
+    <p class="eyebrow fade-in">// formação</p>
+    <h2 class="fade-in" style="--delay: .1s">Formação e <span class="accent">idiomas</span></h2>
+
+    <ol class="timeline">
+      <li class="fade-in" style="--delay: .15s">
+        <div class="panel">
+          <p class="when">EM ANDAMENTO · CONCLUSÃO EM 2027</p>
+          <h3>Pós-graduação em Inteligência Artificial e Mineração de Dados</h3>
+          <p class="muted">Uninter</p>
+        </div>
+      </li>
+      <li class="fade-in" style="--delay: .25s">
+        <div class="panel">
+          <p class="when">CONCLUÍDO EM 2025</p>
+          <h3>Análise e Desenvolvimento de Sistemas</h3>
+          <p class="muted">Uninter</p>
+        </div>
+      </li>
+      <li class="fade-in" style="--delay: .35s">
+        <div class="panel">
+          <p class="when">IDIOMAS</p>
+          <h3>Português e inglês</h3>
+          <p class="muted">Português (nativo) · Inglês (intermediário)</p>
+        </div>
+      </li>
+    </ol>
   </main>
 
   <footer>
-    <p>&copy; 2025 Caio Vinicius </p>
+    <p>&copy; 2025 Caio Vinicius · <a href="https://github.com/CaioViniciusReis" target="_blank" rel="noopener">GitHub</a></p>
   </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
